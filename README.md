@@ -2,7 +2,8 @@
 
 Laboratório educacional, modular e reproduzível de **avaliação metodológica de modelos de Machine Learning**, **análise de erros de classificação** e **auditoria de fairness (Responsible AI)** construído em Python, Pandas, scikit-learn, Fairlearn e Pytest sobre a base histórica **Adult / Census Income** (OpenML ID 1590, versão 2 / UCI ID 2).
 
-> **Aviso científico e ético obrigatório:** Este projeto é um **laboratório educacional de estudo e portfólio** baseado em dados históricos do Censo dos EUA de 1994. A variável alvo representa apenas uma faixa de renda observada naquela amostra (`<=50K` ou `>50K`). **Este modelo não certifica ausência de discriminação, não representa a população atual e não deve ser utilizado para contratação, concessão de crédito, decisões de emprego ou qualquer decisão real sobre pessoas.**
+> **Responsible AI:** análise de dados históricos de renda e disparidades entre grupos.
+> O modelo é destinado à pesquisa e não deve orientar decisões reais sobre pessoas.
 
 ---
 
@@ -214,7 +215,6 @@ adult-income-classification/
 ├── requirements.txt                          # Dependencias fixadas (pandas, scikit-learn, fairlearn, pytest)
 ├── .gitattributes                            # Protecao de LF e integridade SHA-256 do CSV
 ├── .gitignore
-├── INTERVIEW_NOTES.md                        # Notas originais da V1 (preservadas intactas)
 ├── README.md                                 # Documentacao principal V2
 ├── data/
 │   ├── README.md                             # Proveniencia, CC BY 4.0, diferencas UCI vs OpenML e SHA-256
@@ -240,13 +240,7 @@ adult-income-classification/
 │       └── exports.py                        # Gravacao atomica com rollback dos 14 relatorios
 ├── reports/                                  # 14 relatorios reproduziveis (CSV, JSON e Markdown)
 ├── tests/                                    # 29 testes Pytest 100% offline + auditoria AST
-└── docs/                                     # 13 guias tecnicos, trilha de aprendizagem, desafios e auditoria
+└── docs/                                     # Arquitetura, dados, metodologia, avaliação e Responsible AI
 ```
 
 ---
-
-## 11. Minha Contribuição e Assistência de IA
-
-Este projeto evoluiu a partir do meu trabalho inicial na V1 ([notebooks/adult_income_analysis.ipynb](notebooks/adult_income_analysis.ipynb)), onde defini o problema, a divisão estratificada, a pipeline de pré-processamento, a comparação inicial de modelos e a primeira auditoria de fairness com Fairlearn.
-
-Na evolução para a **V2**, contei com assistência de IA como mentoria técnica e aceleração de engenharia para estruturar a arquitetura modular em `src/`, implementar a camada de reconciliação matemática (`VAL-01` a `VAL-16`), expandir a análise de erros e o experimento controlado com atributos sensíveis, criar os testes offline em Pytest e organizar o material de estudo em `docs/`. Mantive todas as restrições compatíveis com o meu nível atual (código procedural simples, sem NumPy direto, sem gráficos externos, sem novos algoritmos de ML e com autorização explícita para cada novo recurso introduzido), seguindo em estudo e prática para consolidar o domínio técnico e a autonomia.
