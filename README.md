@@ -244,3 +244,7 @@ adult-income-classification/
 ```
 
 ---
+
+## Licença do código
+
+O código-fonte original de titularidade de Luan Gabriel é disponibilizado sob a [licença MIT](LICENSE). Datasets e materiais de terceiros não estão incluídos; consulte o [escopo da licença](LICENSE-SCOPE.md).
