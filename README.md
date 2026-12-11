@@ -1,5 +1,9 @@
 # Adult Income: Model Evaluation & Fairness V2
 
+**Quick overview (EN).** Educational Python lab for comparing income classifiers and auditing subgroup errors in historical U.S. Census data. It uses scikit-learn, Fairlearn and 29 pytest tests. This is not intended for decisions about people.
+
+[Model evaluation](reports/model_evaluation_report.md) · [Fairness audit](reports/fairness_audit_report.md)
+
 Laboratório educacional, modular e reproduzível de **avaliação metodológica de modelos de Machine Learning**, **análise de erros de classificação** e **auditoria de fairness (Responsible AI)** construído em Python, Pandas, scikit-learn, Fairlearn e Pytest sobre a base histórica **Adult / Census Income** (OpenML ID 1590, versão 2 / UCI ID 2).
 
 > **Responsible AI:** análise de dados históricos de renda e disparidades entre grupos.
@@ -183,7 +187,7 @@ Comparei o **Cenário A** (`14` features originais) contra o **Cenário B** (`12
 
 ## 9. Instalação, Execução e Testes
 
-Requer **Python 3.12** (validado em Python `3.12.7`).
+Recomenda-se **Python 3.12** para reprodução local. O workflow de CI também testa **Python 3.14**.
 
 ```powershell
 # 1. Criar e ativar ambiente virtual limpo
